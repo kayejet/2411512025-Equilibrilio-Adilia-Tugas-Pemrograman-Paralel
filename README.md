@@ -1,0 +1,1 @@
+# 2411512025-Equilibrilio-Adilia-Tugas-Pemrograman-Paralel
